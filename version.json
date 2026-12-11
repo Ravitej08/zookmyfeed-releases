@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 4,
-  "latestVersionName": "2.0",
-  "releaseNotes": "• Fixed auto-swipe on Instagram & Reels\n• Added automatic Sponsored/Ad skipping\n• Added YouTube long-video Skip Ad auto-clicker",
+  "latestVersionCode": 6,
+  "latestVersionName": "2.2",
+  "releaseNotes": "\u2022 Flash-fast 250ms scroll cooldown & 100ms swipe\n\u2022 Redesigned UI with app icon toggles & removable keyword blocks\n\u2022 One-tap Setup & Permissions buttons\n\u2022 Automatic background update download on launch",
   "termsAndConditions": "All feed filtering runs 100% locally on your device.",
-  "apkDownloadUrl": "https://github.com/Ravitej08/zookmyfeed-releases/releases/download/v2.0/app-release.apk"
+  "apkDownloadUrl": "https:https://github.com"
 }
