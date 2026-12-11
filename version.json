@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "2.2",
-  "releaseNotes": "\u2022 Flash-fast 250ms scroll cooldown & 100ms swipe\n\u2022 Redesigned UI with app icon toggles & removable keyword blocks\n\u2022 One-tap Setup & Permissions buttons\n\u2022 Automatic background update download on launch",
+  "latestVersionCode": 7,
+  "latestVersionName": "2.3",
+  "releaseNotes": "\u2022 Apple-style sleek dark UI with real app icons\n\u2022 Dedicated Skip Ads toggle & live Ads/Posts Saved counters\n\u2022 Interactive Green/Red permission buttons",
   "termsAndConditions": "All feed filtering runs 100% locally on your device.",
   "apkDownloadUrl": "https://githttps://hub.com"
 }
