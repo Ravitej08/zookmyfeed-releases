@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 3,
-  "latestVersionName": "1.2",
-  "releaseNotes": "Fixed release build crash and pre-filled default keywords.",
+  "latestVersionCode": 4,
+  "latestVersionName": "2.0",
+  "releaseNotes": "• Fixed auto-swipe on Instagram & Reels\n• Added automatic Sponsored/Ad skipping\n• Added YouTube long-video Skip Ad auto-clicker",
   "termsAndConditions": "All feed filtering runs 100% locally on your device.",
-  "apkDownloadUrl": "https://github.com/Ravitej08/zookmyfeed-releases/releases/download/v1.2/app-release.apk"
+  "apkDownloadUrl": "https://github.com/Ravitej08/zookmyfeed-releases/releases/download/v2.0/app-release.apk"
 }
