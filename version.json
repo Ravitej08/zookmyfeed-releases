@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "1.1",
-  "releaseNotes": "Fixed startup UI crash and added pre-filled default keywords.",
+  "latestVersionCode": 3,
+  "latestVersionName": "1.2",
+  "releaseNotes": "Fixed release build crash and pre-filled default keywords.",
   "termsAndConditions": "All feed filtering runs 100% locally on your device.",
-  "apkDownloadUrl": "https://github.com/Ravitej08/zookmyfeed-releases/releases/download/v1.1/app-release.apk"
+  "apkDownloadUrl": "https://github.com/Ravitej08/zookmyfeed-releases/releases/download/v1.2/app-release.apk"
 }
