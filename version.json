@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 8,
-  "latestVersionName": "3.0",
-  "releaseNotes": "\u2022 Direction-aware 80ms instant scroll (never fights you when scrolling back up)\n\u2022 Ad Avoider auto-detects supported apps installed on your phone\n\u2022 Ghost Mode one-tap switch + How Zookmyfeed Works guide\n\u2022 Guided step-by-step Permission dialogs",
+  "latestVersionCode": 35,
+  "latestVersionName": "3.5",
+  "releaseNotes": "• Claude-minimal 4-tab UI (Home, Modes, Shield, Clarity)\n• Press-and-hold Quote Shield with Bhagavad Gita & Coding decks\n• Intentional Launch Gate (Curate Feed vs Jumpstart Session)\n• Lag-free direction-aware scroll state machine & Focus Lock",
   "termsAndConditions": "All feed filtering runs 100% locally on your device.",
-  "apkDownloadUrl": "https://github.com/Ravitej08/zookmyfeed-releases/releases/download/v3.0/app-release.apk"
+  "apkDownloadUrl": "https://github.com"
 }
