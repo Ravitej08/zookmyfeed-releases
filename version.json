@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 36,
-  "latestVersionName": "3.5",
-  "releaseNotes": "\u2022 Claude-minimal 4-tab UI (Home, Modes, Shield, Clarity)\n\u2022 Press-and-hold Quote Shield with Bhagavad Gita & Coding decks\n\u2022 Intentional Launch Gate (Curate Feed vs Jumpstart Session)\n\u2022 Lag-free direction-aware scroll state machine & Focus Lock",
+  "latestVersionCode": 40,
+  "latestVersionName": "4.0",
+  "releaseNotes": "\u2022 Restored real app icons, custom Interest & Blocked keyword chips, and clear ON/OFF permission deep-links\n\u2022 Claude-minimal 4-tab UI (Home, Filter, Shield, Stats) + User Guide & Menu\n\u2022 Interactive Launch Gate (type your goal to auto-search or skip straight to Home)\n\u2022 Movable floating quick-access bubble with live stats & Category Analytics graphs",
   "termsAndConditions": "All feed filtering runs 100% locally on your device.",
-  "apkDownloadUrl": "https://github.com/Ravitej08/zookmyfeed-releases/releases/download/v3.5/app-release.apk"
+  "apkDownloadUrl": "https://https://github.com"
 }
