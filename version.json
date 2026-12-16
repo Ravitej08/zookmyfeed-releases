@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 40,
-  "latestVersionName": "4.0",
-  "releaseNotes": "\u2022 Restored real app icons, custom Interest & Blocked keyword chips, and clear ON/OFF permission deep-links\n\u2022 Claude-minimal 4-tab UI (Home, Filter, Shield, Stats) + User Guide & Menu\n\u2022 Interactive Launch Gate (type your goal to auto-search or skip straight to Home)\n\u2022 Movable floating quick-access bubble with live stats & Category Analytics graphs",
+  "latestVersionCode": 41,
+  "latestVersionName": "4.1",
+  "releaseNotes": "\u2022 Fixed 36dp app icon sizing & spacing in Target Apps list\n\u2022 Quote Shield now leaves Android Back, Home & Recents buttons uncovered and touchable\n\u2022 Unified feed & Reels filtering across Instagram, YouTube, Facebook, and X",
   "termsAndConditions": "All feed filtering runs 100% locally on your device.",
-  "apkDownloadUrl": "https://https://github.com"
+  "apkDownloadUrl": "https://github.comRavitej08/zookmyfeed-releases/releases/download/v4.1/app-release.apk"
 }
